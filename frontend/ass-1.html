@@ -1,0 +1,159 @@
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form</title>
+    <style>
+        body { margin: 0; font-family: Arial, sans-serif; background: #f4f4f4; }
+        .header {
+            background: #0077b5;
+            color: #fff;
+            padding: 18px 0 10px 0;
+            text-align: center;
+            font-size: 30px;
+            font-weight: bold;
+            letter-spacing: 2px;
+        }
+        .navbar {
+            background: #eee;
+            padding: 20px 0;
+            text-align: center;
+            font-size: 20px;
+        }
+        .navbar a {
+            color: #0077b5;
+            text-decoration: none;
+            margin: 0 18px;
+            font-weight: bold;
+        }
+        .navbar a:hover {
+            text-decoration: underline;
+        }
+        .temp{
+            border: 2px solid rgb(14, 0, 0);
+            padding: 10px;
+            margin-left:35%;
+            margin-top:5%;
+            width: 30%;
+            text-align: center;
+            background-color: lightgrey;
+            background: 0.3s;
+        }
+        .flex-form {
+            display: flex;
+            flex-direction: column;
+            gap: 18px;
+        }
+        .form-row {
+            display: flex;
+            align-items: center;
+            gap: 18px;
+            flex-wrap: wrap;
+        }
+        .form-row label {
+            min-width: 140px;
+            font-weight: bold;
+        }
+        .form-row input[type="text"],
+        .form-row input[type="email"],
+        .form-row input[type="password"],
+        .form-row input[type="tel"],
+        .form-row select {
+            flex: 1;
+            padding: 6px;
+            border-radius: 6px;
+            border: 1px solid #aaa;
+        }
+        .form-row button {
+            padding: 10px 24px;
+            background: #0077b5;
+            color: #fff;
+            border: none;
+            border-radius: 6px;
+            font-size: 1em;
+            cursor: pointer;
+        }
+        .form-row button:hover {
+            background: #005983;
+        }
+        .gender-group {
+            display: flex;
+            gap: 12px;
+        }
+        @media (max-width: 700px) {
+            .temp {
+                margin-left: 5%;
+                width: 90%;
+            }
+            .flex-form {
+                gap: 12px;
+            }
+            .form-row {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 8px;
+            }
+            .form-row label {
+                min-width: unset;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="header">Registration Form</div>
+    <div class="navbar">
+        <a href="#">Home</a> |
+        <a href="#">Courses</a> |
+        <a href="#">Contact Us</a>
+    </div>
+    <h1 style="text-align:center; margin-top:30px;">Registration Form</h1>
+    <div class="temp">
+        <form class="flex-form">
+            <div class="form-row">
+                <label for="name">* Name :</label>
+                <input type="text" id="name" name="name">
+            </div>
+            <div class="form-row">
+                <label for="email">* Email :</label>
+                <input type="email" id="email" name="email">
+            </div>
+            <div class="form-row">
+                <label for="course">* Select a Course :</label>
+                <select id="course" name="course">
+                    <option value="select">--Select a Course--</option>
+                    <option value="web development">Web Development</option>
+                    <option value="data science">Data Science</option>
+                    <option value="cyber security">Cyber Security</option>
+                    <option value="cloud computing">Cloud Computing</option>
+                    <option value="ai and ml">AI and ML</option>
+                </select>
+            </div>
+            <div class="form-row">
+                <label>* Gender :</label>
+                <div class="gender-group">
+                    <input type="radio" id="male" name="gender" value="Male"><label for="male">Male</label>
+                    <input type="radio" id="female" name="gender" value="Female"><label for="female">Female</label>
+                </div>
+            </div>
+            <div class="form-row">
+                <label for="password">* Password :</label>
+                <input type="password" id="password" name="password">
+            </div>
+            <div class="form-row">
+                <label for="cpassword">* Confirm Password :</label>
+                <input type="password" id="cpassword" name="cpassword">
+            </div>
+            <div class="form-row">
+                <label for="phone">Phone :</label>
+                <input type="tel" id="phone" name="phone">
+            </div>
+            <div class="form-row">
+                <button type="submit" value="Register">Register</button>
+            </div>
+            <div class="form-row">
+                <p style="margin:0;">* indicates mandatory to fill</p>
+            </div>
+        </form>
+    </div>
+</body>
+</html>
